@@ -20,6 +20,15 @@
 		"LS_POstgresql_properties_typeProperties_username": {
 			"value": "neondb_owner"
 		},
+		"LS_azuresqldatabase_properties_typeProperties_server": {
+			"value": "caresync-serversync.database.windows.net"
+		},
+		"LS_azuresqldatabase_properties_typeProperties_database": {
+			"value": "caresync-sqldb"
+		},
+		"LS_azuresqldatabase_properties_typeProperties_userName": {
+			"value": "databeli"
+		},
 		"containerUri": {
 			"value": ""
 		},
