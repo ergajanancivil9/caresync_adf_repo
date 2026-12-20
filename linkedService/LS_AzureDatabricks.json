@@ -12,7 +12,8 @@
 					"type": "LinkedServiceReference"
 				},
 				"secretName": "adb-toekn"
-			}
+			},
+			"existingClusterId": "1220-132715-a9bljs0r"
 		}
 	}
 }
