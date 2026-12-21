@@ -8,6 +8,9 @@
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://caresyncazureproject.dfs.core.windows.net/"
 		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1220-132715-a9bljs0r"
+		},
 		"LS_Azurekeyvault_properties_typeProperties_baseUrl": {
 			"value": "https://caresynckeyvaultneon.vault.azure.net/"
 		},
